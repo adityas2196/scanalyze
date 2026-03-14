@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "814283915274",
+    "project_id": "scanalyze-2fbff",
+    "storage_bucket": "scanalyze-2fbff.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:814283915274:android:885a065e186998cd8d5ff3",
+        "android_client_info": {
+          "package_name": "com.example.scanalyze"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "814283915274-ubq0muc75l2sd1llsofs6rf43a32lj8n.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.scanalyze",
+            "certificate_hash": "601d1ed0fea2f9dd4bf9d536950791d5a910bc1c"
+          }
+        },
+        {
+          "client_id": "814283915274-50mro249ppjfsfcll42krr59grghnou6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWUnnkf4-AovgSY3PmWuneKCN3NIvn8CY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "814283915274-50mro249ppjfsfcll42krr59grghnou6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
