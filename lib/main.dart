@@ -1,13 +1,10 @@
 
 import 'package:firebase_app_check/firebase_app_check.dart';
-import 'package:firebase_auth/firebase_auth.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:scanalyze/controllers/receipt_provider.dart';
 import 'package:scanalyze/controllers/user_data_providers.dart';
-import 'package:scanalyze/navscreen.dart';
-import 'package:scanalyze/screens/login_page.dart';
 import 'package:scanalyze/screens/signup_page.dart';
 import 'controllers/custom_auth_provider.dart';
 
